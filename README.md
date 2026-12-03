@@ -2,9 +2,9 @@
 
 **Illusory-motion signals emerge in a connectome-constrained model of the fly visual system trained on optic flow**
 
-[Manuscript (PDF)](manuscript/flyvis_midd_manuscript_V9.pdf) · [Manuscript source](manuscript/manuscript_V9.md)
+[arXiv:2612.02908](https://arxiv.org/abs/2612.02908) · [Manuscript (PDF)](manuscript/flyvis_midd_manuscript_V9.pdf) · [Manuscript source](manuscript/manuscript_V9.md)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24433182.svg)](https://doi.org/10.5281/zenodo.24433182)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.02908-b31b1b.svg)](https://arxiv.org/abs/2612.02908) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24433182.svg)](https://doi.org/10.5281/zenodo.24433182)
 
 This repository contains the manuscript, stimuli, analysis code, processed results, and figures of a study of how FlyVis networks, trained only to estimate optic flow, respond to static motion illusion-like discrete design (MIDD) patterns.
 
